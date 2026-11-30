@@ -1,9 +1,0 @@
-{
-  "name": "Red Vancouver — Personas Desaparecidas BC",
-  "short_name": "Red Vancouver",
-  "start_url": "./index.html",
-  "display": "standalone",
-  "background_color": "#f8fafc",
-  "theme_color": "#0f172a",
-  "lang": "es"
-}
